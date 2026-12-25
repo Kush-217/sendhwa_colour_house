@@ -1,0 +1,10 @@
+{
+  "name": "sendhwa-colour-house-saas",
+  "version": "2.0.0",
+  "description": "Luxury Paint Retail SaaS for Asian Paints, British Paints, Esdee Paints & Sundries",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

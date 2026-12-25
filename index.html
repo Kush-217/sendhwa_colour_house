@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SENDHWA COLOUR HOUSE — Luxury Paint Retail, Billing &amp; Analytics SaaS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="saas-shell">
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Fixed Obsidian SaaS Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <button class="ws-switcher-btn" id="ws-switcher-btn" type="button" aria-label="Switch store workspace">
+          <div class="ws-monogram" id="ws-monogram">SC</div>
+          <div class="ws-meta">
+            <div class="ws-name" id="ws-name">SENDHWA COLOUR HOUSE</div>
+            <div class="ws-branch" id="ws-branch">Sendhwa Flagship · MP</div>
+          </div>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg>
+        </button>
+        <div class="ws-dropdown" id="ws-dropdown"></div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Primary SaaS Navigation">
+        <div class="nav-group">
+          <div class="nav-group-label">Showroom</div>
+          <button class="rail-link active" data-view="shop" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="rail-link-label">Paint Storefront</span>
+            <span class="rail-badge" id="nav-count-products">107</span>
+          </button>
+          <button class="rail-link" data-view="billing" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8"/><path d="M8 11h8"/><path d="M8 15h5"/></svg>
+            <span class="rail-link-label">Billing &amp; Cart</span>
+            <span class="rail-badge rail-badge-gold" id="nav-count-cart">0</span>
+          </button>
+          <button class="rail-link" data-view="pricelist" data-owner-only="true" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2Z"/><path d="M7 7h.01"/></svg>
+            <span class="rail-link-label">Master Price List</span>
+            <span class="rail-badge" id="nav-count-skus">381</span>
+          </button>
+        </div>
+
+        <div class="nav-group" data-owner-only="true">
+          <div class="nav-group-label">Operations</div>
+          <button class="rail-link" data-view="orders" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+            <span class="rail-link-label">Orders &amp; Invoices</span>
+            <span class="rail-badge" id="nav-count-orders">0</span>
+          </button>
+          <button class="rail-link" data-view="customers" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <span class="rail-link-label">Clients &amp; Contractors</span>
+          </button>
+          <button class="rail-link" data-view="qrhub" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></svg>
+            <span class="rail-link-label">Payment QR Hub</span>
+          </button>
+        </div>
+
+        <div class="nav-group" data-owner-only="true">
+          <div class="nav-group-label">Intelligence</div>
+          <button class="rail-link" data-view="analytics" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            <span class="rail-link-label">Sales Analytics</span>
+          </button>
+        </div>
+
+        <div class="nav-group" data-owner-only="true">
+          <div class="nav-group-label">Account</div>
+          <button class="rail-link" data-view="plans" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></svg>
+            <span class="rail-link-label">Plans &amp; Billing</span>
+          </button>
+          <button class="rail-link" data-view="settings" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+            <span class="rail-link-label">Store Settings</span>
+          </button>
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="plan-pill-card" data-view="plans" data-owner-only="true" type="button">
+          <div>
+            <div class="plan-pill-title" id="sidebar-plan-name">Showroom Pro</div>
+            <div class="plan-pill-sub" id="sidebar-plan-sub">Active · Annual</div>
+          </div>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+
+        <div class="profile-row" id="profile-row-owner">
+          <div class="avatar" id="profile-avatar">SO</div>
+          <div class="profile-info">
+            <div class="profile-name" id="profile-name">Store Owner</div>
+            <div class="profile-role" id="profile-role">Owner · Active</div>
+          </div>
+          <button class="rail-icon-btn" id="btn-sign-out" type="button" title="Lock / Switch Account" aria-label="Lock or sign out">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="saas-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="hamburger-btn" id="hamburger-btn" type="button" aria-label="Toggle menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div>
+            <div class="topbar-crumb" id="topbar-crumb">Showroom · Catalog</div>
+            <h1 class="topbar-title" id="topbar-title">Paint Storefront</h1>
+          </div>
+        </div>
+
+        <div class="topbar-center">
+          <svg class="cmd-search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="global-search" class="cmd-search-input" type="search" placeholder="Search Royale, Apex, Shingar, Esdee, SKU, invoices..." autocomplete="off" />
+          <div class="cmd-results" id="cmd-results"></div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="mode-switch" role="group" aria-label="Access Mode">
+            <button class="mode-btn active-owner" id="mode-btn-owner" type="button" title="Administration Mode — Full price &amp; store editing">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>
+              <span>Administration</span>
+            </button>
+            <button class="mode-btn" id="mode-btn-customer" type="button" title="Customer Mode — Browse, add to cart &amp; pay (prices locked)">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+              <span>Customer</span>
+            </button>
+          </div>
+
+          <button class="bell-btn" id="bell-btn" data-owner-only="true" type="button" aria-label="Store status">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+            <span class="bell-dot" id="bell-dot"></span>
+          </button>
+          <div class="notif-popover" id="notif-popover"></div>
+
+          <button class="btn btn-outline btn-sm" id="btn-quick-bill" data-owner-only="true" type="button">+ New Bill</button>
+
+          <button class="bag-btn" id="open-drawer-btn" type="button">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="bag-btn-label">Bag</span>
+            <span id="header-bag-count">0</span>
+            <span class="bag-btn-sep">|</span>
+            <span class="bag-btn-total" id="header-bag-total">₹0</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="app-main">
+        <section class="view-panel active" id="view-shop"></section>
+        <section class="view-panel" id="view-billing"></section>
+        <section class="view-panel" id="view-pricelist"></section>
+        <section class="view-panel" id="view-orders"></section>
+        <section class="view-panel" id="view-customers"></section>
+        <section class="view-panel" id="view-qrhub"></section>
+        <section class="view-panel" id="view-analytics"></section>
+        <section class="view-panel" id="view-plans"></section>
+        <section class="view-panel" id="view-settings"></section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Quick Bag Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="drawer" id="bag-drawer" aria-label="Shopping Bag">
+    <div class="drawer-head">
+      <h3>Current Bill Bag</h3>
+      <button class="modal-close" id="close-drawer-btn" type="button" aria-label="Close">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+    <div class="drawer-foot" id="drawer-foot"></div>
+  </aside>
+
+  <!-- Generic Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal" id="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-title">Details</h3>
+        <button class="modal-close" id="modal-close-btn" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- SaaS Auth Lock Screen -->
+  <div class="auth-screen" id="auth-screen">
+    <div class="auth-brand-side">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <div class="ws-monogram">SC</div>
+        <div>
+          <div style="font-family:var(--font-serif);font-size:24px;letter-spacing:0.12em;font-weight:600;">SENDHWA COLOUR HOUSE</div>
+          <div style="font-size:10px;letter-spacing:0.22em;color:var(--gold-bright);text-transform:uppercase;">Luxury Paint Retail SaaS</div>
+        </div>
+      </div>
+      <div>
+        <h2 style="font-family:var(--font-serif);font-size:46px;font-weight:500;line-height:1.06;margin:0 0 16px;">Asian, British &amp; Esdee Paints in <em>one luxury counter OS.</em></h2>
+        <p style="color:rgba(247,243,236,0.68);font-size:14.5px;max-width:450px;line-height:1.65;">Complete 381-SKU paint catalog, pack-size storefront, automatic GST billing, custom &amp; live dynamic UPI QR payments, unified editable price list, contractor CRM, and brand-level sales analytics.</p>
+      </div>
+      <div style="font-size:11.5px;color:rgba(247,243,236,0.45);letter-spacing:0.1em;text-transform:uppercase;">Sendhwa, Madhya Pradesh · Showroom Cloud v2.0</div>
+    </div>
+    <div class="auth-form-side">
+      <form class="auth-card" id="auth-form">
+        <div class="eyebrow">Counter Access</div>
+        <h3 style="font-family:var(--font-serif);font-size:32px;margin:0 0 6px;">Sign in</h3>
+        <p style="font-size:13px;color:var(--muted);margin:0 0 24px;">Resume your Sendhwa Colour House workspace.</p>
+        <div class="field" style="margin-bottom:14px;">
+          <label for="auth-name">Staff / Owner Name</label>
+          <input id="auth-name" class="input" type="text" required placeholder="Store Owner" />
+        </div>
+        <div class="field" style="margin-bottom:14px;">
+          <label for="auth-email">Email</label>
+          <input id="auth-email" class="input" type="email" required placeholder="owner@sendhwacolourhouse.in" />
+        </div>
+        <div class="field" style="margin-bottom:20px;">
+          <label for="auth-role">Access Mode</label>
+          <select id="auth-role" class="select">
+            <option value="Owner">Administration Mode (Full Access)</option>
+            <option value="Store Manager">Store Manager (Administration)</option>
+            <option value="Billing Cashier">Billing Cashier (Administration)</option>
+            <option value="Customer">Customer Mode (Prices Locked)</option>
+          </select>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">Enter Showroom →</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container"></div>
+  <div id="print-root"></div>
+
+  <script src="js/qr.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
