@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Syntax check all JavaScript files
+        run: |
+          node --check js/qr.js
+          node --check js/data.js
+          node --check js/store.js
+          node --check js/charts.js
+          node --check js/app.js
+          node --check server.js
+          node --check tests/verify.js
+
+      - name: Run automated verification suite
+        run: npm test

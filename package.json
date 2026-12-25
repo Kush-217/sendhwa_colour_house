@@ -1,10 +1,16 @@
 {
   "name": "sendhwa-colour-house-saas",
   "version": "2.0.0",
-  "description": "Luxury Paint Retail SaaS for Asian Paints, British Paints, Esdee Paints & Sundries",
+  "description": "Zero-dependency luxury paint retail SaaS for Asian Paints, British Paints, Esdee Paints & Sundries — featuring auto GST slab billing, ISO UPI QR engine, PIN-protected Administration/Customer modes, master price list, CRM, and SVG BI analytics.",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "node tests/verify.js"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "homepage": "https://sendhwa-colour-house.netlify.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kush-217/sendhwa_colour_house.git"
+  }
 }
